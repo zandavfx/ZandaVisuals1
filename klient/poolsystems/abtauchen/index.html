@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Abtauchen · POOL-SYSTEMS × ZandaVisuals</title>
+<meta name="description" content="Projektstand des KI-Spots „Abtauchen“ für POOL-SYSTEMS.">
+<link rel="icon" href="media/jiskra.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{--bg:#151215;--ink:#252125;--paper:#FAF8F4;--pink:#E8B5CE;--pink2:#F3D3E2;--mute:#A89FA5;--soft:#D9D2D6;--line:rgba(250,248,244,.14);--gap:4px}
+  *{box-sizing:border-box;margin:0}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--paper);font:400 17px/1.55 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--pink);color:var(--ink);padding:8px 12px;border-radius:4px;z-index:9}
+  .skip:focus{left:8px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;white-space:nowrap}
+  .logo img{width:24px;height:24px}
+  .logo small{font-weight:400;color:var(--mute);font-size:14px;margin-left:6px}
+  .lang{display:flex;gap:2px}
+  .lang button{font:700 13px/1 'DM Sans',sans-serif;color:var(--mute);background:none;border:0;padding:14px 10px;border-radius:4px;cursor:pointer}
+  .lang button[aria-pressed="true"]{color:var(--paper);box-shadow:inset 0 -2px 0 var(--pink)}
+  .lang button:hover{color:var(--paper)}
+  button:focus-visible,a:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+  .player{margin-top:22px;border-radius:6px;overflow:hidden;background:#000;aspect-ratio:16/9}
+  .player video{width:100%;height:100%;display:block;object-fit:cover}
+  .note{display:flex;justify-content:space-between;gap:16px;color:var(--mute);font-size:14px;padding:12px 0 0}
+  .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding:48px 0 80px}
+  h1{font-size:clamp(40px,5.6vw,76px);line-height:1.02;letter-spacing:-.025em;font-weight:700}
+  h1 em{font-style:normal;color:var(--pink)}
+  .lead{color:var(--soft);max-width:46ch}
+  .cta{display:inline-block;margin-top:24px;background:var(--pink);color:var(--ink);font-weight:700;padding:16px 26px;border-radius:999px;text-decoration:none;transition:background .2s}
+  .cta:hover{background:var(--pink2)}
+  .under{display:block;margin-top:10px;color:var(--mute);font-size:14px}
+  section{border-top:1px solid var(--line);padding:72px 0 88px}
+  .sec{display:grid;grid-template-columns:220px 1fr;gap:40px}
+  .sec>h2.lbl{font-size:15px;font-weight:700;color:var(--mute);line-height:1.6}
+  h3.big{font-size:clamp(26px,3vw,36px);line-height:1.12;letter-spacing:-.015em;font-weight:700;max-width:24ch}
+  /* pás */
+  .strip{display:flex;height:132px;position:relative;margin-top:52px}
+  .seg{position:relative;overflow:hidden;border-radius:4px;flex:0 0 auto}
+  .seg+.seg,.cut+.seg{margin-left:var(--gap)}
+  .seg img{width:100%;height:100%;object-fit:cover;display:block}
+  .seg.plan{border:1px dashed rgba(250,248,244,.35);display:flex;align-items:flex-end;padding:10px;color:var(--mute);font-size:13px;line-height:1.3}
+  .labels{display:flex;margin-top:12px;font-size:13px;color:var(--soft)}
+  .labels div{flex:0 0 auto}
+  .labels div+div{margin-left:var(--gap)}
+  .labels b{display:block;font-weight:700;color:var(--paper)}
+  .cut{position:absolute;top:-14px;bottom:-14px;left:calc(57% - 3px);width:2px;background:var(--pink)}
+  .cut span{position:absolute;top:-26px;left:-4px;white-space:nowrap;font-size:13px;font-weight:700;color:var(--pink)}
+  .w24{width:calc(24% - var(--gap))}.w24:first-child{width:24%}.w9{width:calc(9% - var(--gap))}.w13{width:calc(13% - var(--gap))}.w16{width:calc(16% - var(--gap))}.w14{width:calc(14% - var(--gap))}
+  .mlegend{display:none;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--soft)}
+  .mlegend b{color:var(--paper)}
+  /* akty */
+  .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .act .fr{aspect-ratio:16/10;border-radius:4px;overflow:hidden;background:#000}
+  .act .fr img{width:100%;height:100%;object-fit:cover;display:block}
+  .act .fr.plan{background:none;border:1px dashed rgba(250,248,244,.35);display:flex;align-items:center;justify-content:center;color:var(--paper);font-size:19px;font-weight:700;line-height:1.3;text-align:center;padding:24px}
+  .act .n{display:block;margin-top:16px;font-size:13px;font-weight:700;color:var(--pink)}
+  .act h3{font-size:21px;margin-top:2px}
+  .act p{color:var(--soft);font-size:15.5px;margin-top:6px;max-width:36ch}
+  /* proč */
+  ol.why{list-style:none;padding:0;counter-reset:w}
+  ol.why li{padding:22px 0;border-top:1px solid var(--line)}
+  ol.why li:first-child{padding-top:0;border-top:0}
+  ol.why li:last-child{border-bottom:1px solid var(--line)}
+  ol.why b{display:block;font-size:19px}
+  ol.why span{display:block;color:var(--soft);max-width:62ch;margin-top:4px}
+  /* další kroky */
+  .next{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+  .next b{min-height:2.8em;line-height:1.4}
+  .next b{display:block;font-size:19px}
+  .next span{display:block;color:var(--soft);margin-top:4px;font-size:15.5px}
+  /* závěr */
+  .close{text-align:left;padding:96px 0 104px}
+  .close h2{font-size:clamp(34px,4.4vw,60px);line-height:1.05;letter-spacing:-.02em;max-width:18ch}
+  .close p{color:var(--soft);max-width:50ch;margin-top:16px}
+  .cal{margin-top:36px;background:var(--paper);border-radius:8px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(0,0,0,.6)}
+  .cal iframe{display:block;width:100%;height:760px;border:0}
+  .calph{min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#70656C;text-align:center;padding:32px}
+  footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px}
+  /* nabíhání */
+  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  @media (max-width:860px){
+    .wrap{padding:0 18px}
+    .logo small{display:none}
+    .hero{grid-template-columns:1fr;gap:20px;padding:28px 0 56px}
+    h1{font-size:34px}
+    .lead{font-size:16px;line-height:1.5}
+    .note span[data-t="date"]{display:none}
+    .cta{margin-top:18px}
+    .sec{grid-template-columns:1fr;gap:12px}
+    section{padding:52px 0 64px}
+    .strip{height:64px;margin-top:44px}
+    .seg.plan{padding:0;color:transparent;font-size:12px}
+    .labels{display:none}
+    .cut{top:-8px;bottom:-8px}
+    .cut span{top:-24px;left:auto;right:-4px}
+    .mlegend{display:flex}
+    .act .fr.plan{display:none}
+    .acts,.next{grid-template-columns:1fr;gap:28px}
+    .next b{min-height:0}
+    .note{flex-direction:column;gap:2px}
+    .close{padding:64px 0 72px}
+    .cal iframe{height:820px}
+    footer .wrap{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#obsah" data-t="skip">Zum Inhalt</a>
+<div class="wrap">
+  <header>
+    <div class="logo"><img src="media/jiskra.svg" alt="" width="24" height="24">ZandaVisuals<small data-t="for">für POOL-SYSTEMS</small></div>
+    <nav class="lang" aria-label="Sprache / Jazyk / Language">
+      <button type="button" data-l="de" aria-pressed="true">DE</button>
+      <button type="button" data-l="cs" aria-pressed="false">CS</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </nav>
+  </header>
+
+  <main id="obsah">
+  <div class="player"><video controls preload="metadata" playsinline poster="media/s48.jpg" src="media/abtauchen-480p.mp4" width="854" height="480"></video></div>
+  <div class="note"><span data-t="note">Rohschnitt 0:00–1:09 · Vorschauqualität (480p) · noch ohne Sprecher und Untertitel</span><span data-t="date">Stand 2. 12. 2026</span></div>
+
+  <div class="hero">
+    <h1 data-t="h1" data-html>Ihr Spot „Abtauchen“:<br>Die erste Minute <em>steht.</em></h1>
+    <div>
+      <p class="lead" data-t="lead">Vater, Mutter und Tochter haben einen Tag, an dem alles zu viel ist. Alle drei heben ab und schweben bis über die Wolken. Geschnitten ist alles bis zu diesem Moment. Die Wendung am Ende führt in den eigenen Pool.</p>
+      <a class="cta" href="#termin" data-t="cta">Termin vereinbaren</a>
+      <span class="under" data-t="under">Ob Sie den Film fertigstellen oder mit anderen Filmen weitermachen möchten: Im Gespräch klären wir die konkreten Möglichkeiten.</span>
+    </div>
+  </div>
+  </main>
+</div>
+
+<section><div class="wrap sec">
+  <h2 class="lbl" data-t="s1">Wo wir stehen</h2>
+  <div class="rv">
+    <h3 class="big" data-t="s1h">1:09 sind geschnitten. Es fehlen noch der Himmel, die Wendung und der Schluss.</h3>
+    <div class="strip">
+      <div class="seg w24"><img src="media/s3.jpg" alt="" loading="lazy" width="1280" height="720"></div>
+      <div class="seg w24"><img src="media/s46.jpg" alt="" loading="lazy" width="1280" height="720"></div>
+      <div class="seg w9"><img src="media/s68.jpg" alt="" loading="lazy" width="1280" height="720"></div>
+      <div class="cut"><span data-t="cut">Schnitt endet hier · 1:09</span></div>
+      <div class="seg plan w13" data-t="p1">zur Ruhe kommen</div>
+      <div class="seg plan w16" data-t="p2">Wendung: die Tochter im eigenen Pool</div>
+      <div class="seg plan w14" data-t="p3">Schlusssatz und Katalog</div>
+    </div>
+    <div class="labels" aria-hidden="true">
+      <div style="width:24%"><b data-t="l1">Der Tag</b><span data-t="l1s">Stau, Küche, Schule</span></div>
+      <div style="width:calc(24% - var(--gap))"><b data-t="l2">Abheben</b><span data-t="l2s">alle drei schweben los</span></div>
+      <div style="width:calc(9% - var(--gap))"><b data-t="l3">Himmel</b><span data-t="l3s">Anfang</span></div>
+      <div style="width:calc(13% - var(--gap))"><b data-t="l3">Himmel</b><span data-t="pl">geplant</span></div>
+      <div style="width:calc(16% - var(--gap))"><b data-t="l5">Wendung</b><span data-t="pl">geplant</span></div>
+      <div style="width:calc(14% - var(--gap))"><b data-t="l6">Schluss</b><span data-t="pl">geplant</span></div>
+    </div>
+    <div class="mlegend" aria-hidden="true"><span><b data-t="mf">fertig</b> · 0:00–1:09</span><span data-t="mp">geplant: Himmel, Wendung, Schluss</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap sec">
+  <h2 class="lbl" data-t="s2">Die Geschichte</h2>
+  <div class="acts rv">
+    <div class="act"><div class="fr"><img src="media/s16.jpg" alt="" loading="lazy" width="1280" height="720"></div><span class="n" data-t="a1n">1 · fertig</span><h3 data-t="a1h">Alles ist zu viel</h3><p data-t="a1p">Der Vater steht im Stau, die Mutter kämpft in der Küche, die Tochter hetzt durch den Schulflur, und ihr Handydisplay springt.</p></div>
+    <div class="act"><div class="fr"><img src="media/s57.jpg" alt="" loading="lazy" width="1280" height="720"></div><span class="n" data-t="a2n">2 · fertig</span><h3 data-t="a2h">Abheben</h3><p data-t="a2p">Alle drei heben ab: Der Vater schießt durch das Autodach bis über die Wolken, die Mutter verschwindet durch die Küchendecke, die Tochter schwebt im Schulflur nach oben.</p></div>
+    <div class="act"><div class="fr plan" data-t="a3f">Der Ort, an dem selbst der Arbeitstag an Gewicht verliert.</div><span class="n" data-t="a3n">3 · geplant</span><h3 data-t="a3h">Die Wendung</h3><p data-t="a3p">In Wahrheit treibt die Tochter mit geschlossenen Augen im eigenen Pool. Der ganze Flug war nur in ihrem Kopf: das Gefühl im Wasser. Dann kommt der Schlusssatz.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap sec">
+  <h2 class="lbl" data-t="s3">Warum so</h2>
+  <ol class="why rv" data-t="why" data-html>
+    <li><div><b>Urlaub zu Hause statt Stau und Flughafen.</b><span>Genau dieses Gefühl haben Sie sich im Fragebogen gewünscht. Der volle Alltag am Anfang macht es spürbar.</span></div></li>
+    <li><div><b>Ihre neue Zielgruppe: Familien, die jedes Jahr wegfahren.</b><span>Diese Familien sehen zuerst ihren vollen Alltag und dann, dass Urlaub auch hinterm eigenen Haus beginnen kann.</span></div></li>
+    <li><div><b>Eine große Sorge Ihrer Kunden: die Baustelle.</b><span>Deshalb steht am Schluss „Auf Wunsch fertig montiert, verrohrt und verkabelt“, dazu der kostenlose Katalog.</span></div></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap sec">
+  <h2 class="lbl" data-t="s4">Wie es weitergeht</h2>
+  <div class="next rv" data-t="next" data-html>
+    <div><b>Den Film fertigstellen</b><span>Die letzten Szenen, Sprecher und Untertitel, Endfassung in voller Qualität.</span></div>
+    <div><b>Kurzfassungen für Meta und YouTube</b><span>Aus demselben Material, auch in 9:16 und 4:5.</span></div>
+    <div><b>Neue Ideen</b><span>Wenn Ihnen der Stil gefällt, entwickeln wir weitere Spots zu Ihren Themen.</span></div>
+  </div>
+</div></section>
+
+<section class="close" id="termin"><div class="wrap">
+  <h2 class="rv" data-t="ch">Wie möchten Sie weitermachen?</h2>
+  <p data-t="cp">Wenn Sie den Film fertigstellen oder mit anderen Filmen weitermachen möchten, buchen Sie einen Termin. Im Gespräch besprechen wir konkrete Möglichkeiten der Zusammenarbeit.</p>
+  <a class="cta" id="ctaEnd" hidden href="https://app.zandavisuals.com/rezervace" data-t="cta">Termin vereinbaren</a>
+  <span class="under" data-t="calnote">Der Kalender ist derzeit auf Tschechisch: Termin wählen, Kontaktdaten eintragen, bestätigen. Die Einladung mit dem Google-Meet-Link erhalten Sie per E-Mail. Das Gespräch führen wir auf Englisch oder Tschechisch.</span>
+  <div class="cal" id="cal"><div class="calph"><span data-t="calph">Hier erscheint der Kalender zur Terminbuchung.</span><a class="cta" href="https://app.zandavisuals.com/rezervace" data-t="cta">Termin vereinbaren</a></div></div>
+</div></section>
+
+<footer><div class="wrap"><span>ZandaVisuals · <a href="https://zandavisuals.com">zandavisuals.com</a></span><span data-t="foot">Projektseite für POOL-SYSTEMS · nicht öffentlich</span></div></footer>
+
+<script>
+(function(){
+  if(!/[?&]staticky=1/.test(location.search))document.documentElement.classList.add('js');
+  var REZ='https://app.zandavisuals.com/rezervace';
+  var T={
+    cs:{skip:'Přeskočit na obsah',for:'pro POOL-SYSTEMS',note:'Pracovní střih 0:00–1:09 · náhledová kvalita (480p) · zatím bez hlasu a titulků',date:'Stav k 2. 12. 2026',
+      h1:'Váš spot „Abtauchen“:<br>první minuta je <em>hotová.</em>',
+      lead:'Táta, máma a dcera mají den, kdy je všeho moc. Všichni tři se vznesou až nad mraky. Sestříháno je všechno až sem. Zvrat na konci vede do vlastního bazénu.',
+      cta:'Domluvit hovor',under:'Ať chcete film dokončit, nebo pokračovat jinými filmy, na hovoru se domluvíme na konkrétních možnostech.',
+      s1:'Kde jsme teď',s1h:'Sestříháno je 1:09. Chybí ještě nebe, zvrat a závěr.',cut:'Tady střih končí · 1:09',
+      p1:'zklidnění nad mraky',p2:'zvrat: dcera ve vlastním bazénu',p3:'závěrečná věta a katalog',
+      l1:'Den',l1s:'kolona, kuchyň, škola',l2:'Odlepení',l2s:'všichni tři se vznesou',l3:'Nebe',l3s:'začátek',pl:'plánováno',l6:'Závěr',l5:'Zvrat',
+      mf:'hotovo',mp:'plánováno: nebe, zvrat, závěr',
+      s2:'Příběh',a1n:'1 · hotovo',a1h:'Všeho je moc',a1p:'Táta stojí v koloně, máma bojuje v kuchyni, dcera spěchá školní chodbou a praskne jí mobil.',
+      a2n:'2 · hotovo',a2h:'Odlepení',a2p:'Všichni tři se vznesou: táta prolétne střechou auta až nad mraky, máma zmizí stropem kuchyně, dcera se na chodbě vznese ke stropu.',
+      a3f:'Místo, kde i pracovní den ztratí váhu.',a3n:'3 · plánováno',a3h:'Zvrat',a3p:'Ve skutečnosti se dcera se zavřenýma očima vznáší ve vlastním bazénu. Celý let byl jen v její hlavě: pocit z vody. Potom přijde závěrečná věta.',
+      s3:'Proč takhle',
+      why:'<li><div><b>Dovolená doma místo kolony a letiště.</b><span>Přesně tenhle pocit jste si přáli ve formuláři. Díky přeplněnému dni na začátku je ho cítit.</span></div></li><li><div><b>Vaše nová cílová skupina: rodiny, které každý rok jezdí pryč.</b><span>Nejdřív vidí svůj plný všední den a potom zjistí, že dovolená může začít i za vlastním domem.</span></div></li><li><div><b>Častá obava vašich zákazníků: stavba.</b><span>Proto závěr řekne „na přání hotově smontovaný, s rozvody i kabeláží“ a nabídne katalog zdarma.</span></div></li>',
+      s4:'Jak dál',
+      next:'<div><b>Dokončit film</b><span>Poslední scény, hlas a titulky, finální verze v plné kvalitě.</span></div><div><b>Krátké verze pro Metu a YouTube</b><span>Ze stejného materiálu, i ve formátech 9:16 a 4:5.</span></div><div><b>Nové nápady</b><span>Pokud se vám styl líbí, připravíme další spoty na vaše témata.</span></div>',
+      ch:'Jak chcete pokračovat?',calnote:'Hovor může být česky, nebo anglicky.',calph:'Tady bude kalendář pro rezervaci hovoru.',cp:'Pokud chcete film dokončit nebo pokračovat jinými filmy, zarezervujte si hovor. Domluvíme se na konkrétních možnostech spolupráce.',foot:'Stránka projektu pro POOL-SYSTEMS · neveřejná'},
+    en:{skip:'Skip to content',for:'for POOL-SYSTEMS',note:'Rough cut 0:00–1:09 · preview quality (480p) · no voice-over or subtitles yet',date:'As of 2 Dec 2026',
+      h1:'Your spot “Abtauchen”:<br>the first minute is <em>done.</em>',
+      lead:'Dad, Mum and their daughter have one of those days when everything is too much. All three lift off and float up above the clouds. Everything up to that moment is cut. The twist at the end leads into their own pool.',
+      cta:'Book a call',under:'Whether you’d like to finish the film or move on to other films, we’ll agree on the concrete options on a call.',
+      s1:'Where we are',s1h:'1:09 is cut. Still to come: the sky, the twist and the ending.',cut:'The cut ends here · 1:09',
+      p1:'calming down above the clouds',p2:'twist: the daughter in their own pool',p3:'closing line and catalogue',
+      l1:'The day',l1s:'traffic, kitchen, school',l2:'Lift-off',l2s:'all three float off',l3:'Sky',l3s:'beginning',pl:'planned',l6:'Ending',l5:'Twist',
+      mf:'done',mp:'planned: sky, twist, ending',
+      s2:'The story',a1n:'1 · done',a1h:'Everything is too much',a1p:'Dad is stuck in traffic, Mum is battling it out in the kitchen, their daughter rushes down the school corridor and her phone cracks.',
+      a2n:'2 · done',a2h:'Lift-off',a2p:'All three lift off: Dad shoots through the car roof, up above the clouds, Mum disappears through the kitchen ceiling, their daughter floats up in the school corridor.',
+      a3f:'The place where even a working day feels weightless.',a3n:'3 · planned',a3h:'The twist',a3p:'In fact, the daughter is floating in their own pool with her eyes closed. The whole flight was only in her head: how the water feels. Then comes the closing line.',
+      s3:'Why this way',
+      why:'<li><div><b>A holiday at home instead of traffic and airports.</b><span>That’s exactly the feeling you asked for in the questionnaire. The busy day at the start makes it tangible.</span></div></li><li><div><b>Your new target group: families who go away every year.</b><span>First they see their own busy everyday life, then they see that a holiday can start in their own back garden.</span></div></li><li><div><b>A common worry among your customers: construction.</b><span>That’s why the ending says „on request fully assembled, plumbed and wired“ and offers the free catalogue.</span></div></li>',
+      s4:'What’s next',
+      next:'<div><b>Finish the film</b><span>The last scenes, voice-over and subtitles, final version in full quality.</span></div><div><b>Short versions for Meta and YouTube</b><span>From the same material, also in 9:16 and 4:5.</span></div><div><b>New ideas</b><span>If you like the style, we’ll develop further spots on other topics.</span></div>',
+      ch:'How would you like to continue?',calph:'The booking calendar appears here.',calnote:'The calendar is currently in Czech: pick a time, enter your contact details, confirm. You’ll get the invitation with the Google Meet link by e-mail. The call can be in English or Czech.',cp:'If you’d like to finish the film or continue with other films, book a call. We’ll agree on concrete ways to work together.',foot:'Project page for POOL-SYSTEMS · not public'}
+  };
+  // výchozí DE ze stránky
+  var de={};document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');if(!(k in de))de[k]=el.hasAttribute('data-html')?el.innerHTML:el.textContent;});
+  T.de=de;
+  function set(l){
+    if(!T[l])l='de';var d=T[l];
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-t]').forEach(function(el){var v=d[el.getAttribute('data-t')];if(v==null)return;if(el.hasAttribute('data-html'))el.innerHTML=v;else el.textContent=v;});
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false');});
+    try{var u=new URL(location);u.searchParams.set('lang',l);history.replaceState(null,'',u);}catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l);});});
+  var q=new URLSearchParams(location.search).get('lang');if(q)set(q);
+  // kalendář přímo na stránce jen na zandavisuals.com (jinde ho prohlížeč nepustí)
+  if(/(^|\.)zandavisuals\.com$/.test(location.hostname)){
+    var c=document.getElementById('cal'),f=document.createElement('iframe');
+    f.src=REZ;f.title='Termin';f.loading='lazy';c.innerHTML='';c.appendChild(f);
+  }
+  // nabíhání
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});els.forEach(function(e){io.observe(e);});}
+  else els.forEach(function(e){e.classList.add('in');});
+})();
+</script>
+</body>
+</html>
